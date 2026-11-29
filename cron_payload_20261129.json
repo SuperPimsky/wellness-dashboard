@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-29",
+  "focus": "Readiness dropped to 63 today, the week's low, driven by short sleep (73, down from 87) and an elevated resting heart rate -- take it as a recovery day, not a push. Trend weight is flat around 187 lb for the third straight week (weekly rate ~0), off pace for 155 lb by June 2027.",
+  "readiness": {
+    "score": 63,
+    "trend": [68, 89, 87, 89, 89, 80, 87, 63],
+    "contributors": {
+      "activity_balance": 92,
+      "body_temperature": 71,
+      "hrv_balance": 71,
+      "previous_day_activity": 84,
+      "previous_night": 65,
+      "recovery_index": 39,
+      "resting_heart_rate": 40,
+      "sleep_balance": 89,
+      "sleep_regularity": 87
+    }
+  },
+  "sleep": {
+    "score": 73,
+    "trend": [89, 85, 77, 81, 87, 78, 87, 73],
+    "contributors": {
+      "deep_sleep": 95,
+      "efficiency": 93,
+      "latency": 56,
+      "rem_sleep": 51,
+      "restfulness": 92,
+      "timing": 100,
+      "total_sleep": 55
+    }
+  },
+  "nutrition": {
+    "calories_logged": 0,
+    "calories_target": 1752.91,
+    "protein_logged": 0,
+    "protein_target": 150,
+    "water_logged": 0,
+    "water_target": 125
+  },
+  "training": {
+    "sessions_7d": 2,
+    "last_workout": {
+      "date": "2026-11-26",
+      "title": "Full Body Circuit \u2014 Calorie Burn (Thanksgiving swap, Thu 11/26)"
+    }
+  },
+  "weight": {
+    "latest": 190.5,
+    "prior": 186.6,
+    "unit": "lb"
+  },
+  "trend": {
+    "trend_weight": 187.2,
+    "weekly_rate_lb": 0.01,
+    "goal_weight": 155,
+    "goal_date": "2027-06-01",
+    "projected_goal_date": "not on current pace",
+    "on_pace": false,
+    "note": "Smoothed (EMA) trend weight has held flat around 186.5-187.2 lb for three weeks; weekly rate is essentially zero, not the 1 lb/wk pace the June 2027 goal needs."
+  },
+  "streak": {
+    "current_streak": 4,
+    "status": "Rest",
+    "message": "Readiness at 63 and sleep down to 73 after a rough night -- today's rest is the right call, not a miss. You've trained twice this week already. Streak holds."
+  }
+}
