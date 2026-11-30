@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-30",
+  "focus": "It's been 4 days since your last session (Thu's Thanksgiving-week circuit) -- readiness is holding fine around 75, so today's a good window to get back in. Trend weight is still flat near 187.5 lb for the fourth straight week, off the 1 lb/wk pace needed for 155 by June 2027; nothing logged in FoodNoms yet today.",
+  "readiness": {
+    "score": 75,
+    "trend": [68, 89, 87, 89, 89, 80, 87, 75],
+    "contributors": {
+      "activity_balance": 92,
+      "body_temperature": 71,
+      "hrv_balance": 73,
+      "previous_day_activity": 84,
+      "previous_night": 88,
+      "recovery_index": 49,
+      "resting_heart_rate": 73,
+      "sleep_balance": 97,
+      "sleep_regularity": 87
+    }
+  },
+  "sleep": {
+    "score": 82,
+    "trend": [89, 85, 77, 81, 87, 78, 87, 82],
+    "contributors": {
+      "deep_sleep": 95,
+      "efficiency": 90,
+      "latency": 56,
+      "rem_sleep": 76,
+      "restfulness": 84,
+      "timing": 77,
+      "total_sleep": 86
+    }
+  },
+  "nutrition": {
+    "calories_logged": 0,
+    "calories_target": 1752.91,
+    "protein_logged": 0,
+    "protein_target": 150,
+    "water_logged": 0,
+    "water_target": 125
+  },
+  "training": {
+    "sessions_7d": 1,
+    "last_workout": {
+      "date": "2026-11-26",
+      "title": "Full Body Circuit \u2014 Calorie Burn (Thanksgiving swap, Thu 11/26)"
+    }
+  },
+  "weight": {
+    "latest": 190.5,
+    "prior": 186.6,
+    "unit": "lb"
+  },
+  "trend": {
+    "trend_weight": 187.6,
+    "weekly_rate_lb": 0.25,
+    "goal_weight": 155,
+    "goal_date": "2027-06-01",
+    "projected_goal_date": "not on current pace",
+    "on_pace": false,
+    "note": "Smoothed trend weight has held flat/slightly up near 187.5-187.6 lb for a fourth straight week -- weekly rate is about +0.25 lb, the wrong direction for the 1 lb/wk pace the June 2027 goal needs."
+  },
+  "streak": {
+    "current_streak": 22,
+    "status": "Light",
+    "message": "A few days off since Thursday's session and readiness is holding in the mid-70s -- ease back in today rather than forcing a max effort. Streak's intact."
+  }
+}
