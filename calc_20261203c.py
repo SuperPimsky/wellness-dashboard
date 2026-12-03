@@ -11,6 +11,7 @@ P=json.load(open("cron_payload_20261203b.json"))
 P["readiness"]["trend"]=[89,80,87,75,81,81,72,80]
 P["weight"]={"latest":185.4,"prior":round(83.854*2.20462,1),"unit":"lb"}
 P["trend"].update(trend_weight=round(t[-1],1),weekly_rate_lb=round(rate,2),projected_goal_date="not on current pace",on_pace=False,note="EMA trend roughly flat over 14 days; goal needs ~1 lb/wk.")
+P["nutrition"].update(calories_logged=997.66,protein_logged=124.68,water_logged=48.18)
 P["focus"]=f"Weight trend is flat ({t[-1]:.1f} lb, {rate:+.2f} lb/wk) against a 155 lb June goal — that's the real gap, not recovery. Readiness 80 and 7 days since your last Hevy session: today is a good day to train."
 json.dump(P,open("cron_payload_20261203c.json","w"))
 print(subprocess.run(["python3","build_dashboard.py",json.dumps(P)],capture_output=True,text=True))
