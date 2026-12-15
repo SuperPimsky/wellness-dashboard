@@ -19,7 +19,7 @@ p={"date":"2026-12-15","focus":f"Readiness 82, sleep 80: recovered and two days 
 "readiness":{"score":82,"trend":r,"contributors":rc},"sleep":{"score":80,"trend":s,"contributors":sc},
 "nutrition":{"calories_logged":0,"calories_target":1752.91,"protein_logged":0,"protein_target":150,"water_logged":0,"water_target":125},
 "training":{"sessions_7d":1,"last_workout":{"date":"2026-12-13","title":"Full Body 2"}},
-"weight":{"latest":186.9,"prior":round(raw["2026-12-01"]*2.20462,1),"unit":"lb"},
+"weight":{"latest":186.5,"prior":round(raw["2026-12-01"]*2.20462,1),"unit":"lb"},
 "trend":{"trend_weight":round(tw,1),"weekly_rate_lb":round(rate,2),"goal_weight":155,"goal_date":"2027-06-01","projected_goal_date":proj,"on_pace":on,"note":"EMA trend (Happy Scale-style, 0.1 smoothing) from Withings daily weigh-ins."},
 "streak":{"current_streak":26,"status":"Moderate","message":"Two days since Full Body 2 and recovery looks solid. A moderate session fits, and yesterday's rest was the right call."}}
 json.dump(p,open("payload_20261215_0818.json","w"))
