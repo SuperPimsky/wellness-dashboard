@@ -1,0 +1,8 @@
+{"date":"2026-12-16","focus":"Readiness 86, sleep 82: best recovery in the week and 3 days since Full Body 2, so train today. Weight trend 187.0 sits inside the Dec 31 band (185.0-187.5) but the 14-day rate (-0.36 lb/wk) and 28-day rate (+0.19 lb/wk gain) disagree; the projected 155 date is 2028-09-02, well off the Jul 2027 goal. Log food today so the trend is judged on real intake.",
+"readiness":{"score":86,"trend":[81,88,81,81,82,82,80,86],"contributors":{"activity_balance":87,"body_temperature":98,"hrv_balance":78,"previous_day_activity":76,"previous_night":90,"recovery_index":100,"resting_heart_rate":84,"sleep_balance":75,"sleep_regularity":86}},
+"sleep":{"score":82,"trend":[73,75,80,90,73,80,68,82],"contributors":{"deep_sleep":97,"efficiency":95,"latency":91,"rem_sleep":62,"restfulness":81,"timing":100,"total_sleep":73}},
+"nutrition":{"calories_logged":0,"calories_target":1752.91,"protein_logged":0,"protein_target":150,"water_logged":0,"water_target":125},
+"training":{"sessions_7d":1,"last_workout":{"date":"2026-12-13","title":"Full Body 2"}},
+"weight":{"latest":186.5,"prior":186.8,"unit":"lb"},
+"trend":{"trend_weight":187.0,"weekly_rate_lb":-0.36,"goal_weight":155,"goal_date":"2027-07-31","projected_goal_date":"2028-09-02","on_pace":true,"note":"Dec 31 band 185.0-187.5; 28-day rate disagrees in sign (+0.19 lb/wk gain vs 0.36 lb/wk loss over 14 days)."},
+"streak":{"current_streak":28,"status":"Push","message":"Three days since Full Body 2 and recovery is the best of the week, so today is a good one to train; the rest days in between were the right call and the streak is intact."}}
