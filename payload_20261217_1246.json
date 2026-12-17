@@ -1,0 +1,8 @@
+{"date":"2026-12-17","focus":"Readiness 82 (HRV balance 68 is the soft spot), sleep 73 (restfulness 52, latency 1). It's 4 days since Full Body 2, 1 session in 7 days: train today, moderate load. Trend weight 186.5 is inside the Dec 31 band (185.0-187.5); nothing logged yet, so front-load protein toward 150 g.",
+"readiness":{"score":82,"trend":[88,81,81,82,82,80,86,82],"contributors":{"activity_balance":87,"body_temperature":87,"hrv_balance":68,"previous_day_activity":83,"previous_night":67,"recovery_index":54,"resting_heart_rate":84,"sleep_balance":76,"sleep_regularity":88}},
+"sleep":{"score":73,"trend":[75,80,90,73,80,68,82,73],"contributors":{"deep_sleep":95,"efficiency":65,"latency":1,"rem_sleep":90,"restfulness":52,"timing":100,"total_sleep":85}},
+"nutrition":{"calories_logged":0,"calories_target":1752.91,"protein_logged":0,"protein_target":150,"water_logged":0,"water_target":125},
+"training":{"sessions_7d":1,"last_workout":{"date":"2026-12-13","title":"Full Body 2"}},
+"weight":{"latest":186.0,"prior":185.4,"unit":"lb"},
+"trend":{"trend_weight":186.5,"weekly_rate_lb":-0.4,"goal_weight":155,"goal_date":"2027-07-31","projected_goal_date":"2028-06-15","on_pace":true,"note":"Dec 31 band 185.0-187.5. 28-day rate disagrees: +0.13 lb/wk (gaining) vs 14-day -0.4 lb/wk."},
+"streak":{"current_streak":28,"status":"Moderate","message":"Four days since your last session and readiness is solid, so a moderate lift fits today; the lighter days in between were the right call and the streak is intact."}}
