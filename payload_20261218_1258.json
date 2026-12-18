@@ -1,0 +1,8 @@
+{"date":"2026-12-18","focus":"Readiness 80 and 5 days since your last lift (Full Body 2, 12/13): green light to train today. Sleep was a 69 (REM 46, latency 19), so keep volume moderate. Nothing logged in FoodNoms yet today (1,753 kcal / 150g protein targets). Weight trend 186.5 is inside the Dec 31 band, but the 14-day rate (0.33 lb/wk) is a third of the 1 lb/wk plan.",
+"readiness":{"score":80,"trend":[81,81,82,82,80,86,82,80],"contributors":{"activity_balance":91,"body_temperature":98,"hrv_balance":74,"previous_day_activity":81,"previous_night":58,"recovery_index":56,"resting_heart_rate":93,"sleep_balance":73,"sleep_regularity":88}},
+"sleep":{"score":69,"trend":[80,90,73,80,68,82,73,69],"contributors":{"deep_sleep":96,"efficiency":79,"latency":19,"rem_sleep":46,"restfulness":69,"timing":87,"total_sleep":73}},
+"nutrition":{"calories_logged":0,"calories_target":1752.9,"protein_logged":0,"protein_target":150,"water_logged":0,"water_target":125},
+"training":{"sessions_7d":1,"last_workout":{"date":"2026-12-13","title":"Full Body 2"}},
+"weight":{"latest":186.0,"prior":186.4,"unit":"lb"},
+"trend":{"trend_weight":186.5,"weekly_rate_lb":-0.33,"goal_weight":155,"goal_date":"2027-07-31","projected_goal_date":"2028-10-11","on_pace":true,"note":"Dec 31 band 185.0-187.5; 14-day rate -0.33 lb/wk but 28-day rate is +0.2 (gaining), so signs disagree."},
+"streak":{"current_streak":28,"status":"Push","message":"Streak holds at 28. The last few days off were recovery, and readiness is 80 with 5 days of rest behind you, so today is a good one to lift."}}
