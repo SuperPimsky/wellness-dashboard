@@ -1,0 +1,8 @@
+{"date":"2026-12-18","focus":"Five days since Full Body 2 (12/13) and 1 session in 7. Readiness 82 and sleep 73 (restfulness weak), so a moderate lift today is the right move. Trend weight 186.5 sits inside the Dec 31 band (185.0-187.5); 14-day rate -0.33 lb/wk but 28-day is +0.2 (gaining), so the pace is soft.",
+"readiness":{"score":82,"trend":[81,81,82,82,80,86,82],"contributors":{"activity_balance":87,"body_temperature":87,"hrv_balance":68,"previous_day_activity":83,"previous_night":67,"recovery_index":54,"resting_heart_rate":84,"sleep_balance":76,"sleep_regularity":88}},
+"sleep":{"score":73,"trend":[80,90,73,80,68,82,73],"contributors":{"deep_sleep":95,"efficiency":65,"latency":1,"rem_sleep":90,"restfulness":52,"timing":100,"total_sleep":85}},
+"nutrition":{"calories_logged":0,"calories_target":1752.91,"protein_logged":0,"protein_target":150,"water_logged":0,"water_target":125},
+"training":{"sessions_7d":1,"last_workout":{"date":"2026-12-13","title":"Full Body 2"}},
+"weight":{"latest":186,"prior":186.4,"unit":"lb"},
+"trend":{"trend_weight":186.5,"weekly_rate_lb":-0.33,"goal_weight":155,"goal_date":"2027-07-31","projected_goal_date":"not on current pace","on_pace":true,"note":"Dec 31 band 185.0-187.5; 28-day rate (+0.2 lb/wk, gaining) disagrees in sign with 14-day (-0.33 lb/wk)."},
+"streak":{"current_streak":28,"status":"Moderate","message":"Five days since your last lift and readiness is solid, so a moderate session fits; the gap was recovery, not failure, and the streak is intact."}}
